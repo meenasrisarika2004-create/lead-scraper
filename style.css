@@ -1,0 +1,16 @@
+body {
+  font-family: Arial;
+  padding: 30px;
+  background: #eef;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px 0;
+}
+
+li {
+  background: white;
+  margin: 10px 0;
+  padding: 10px;
+}
